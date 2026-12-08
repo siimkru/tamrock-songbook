@@ -2,12 +2,11 @@
 {artist: Koit Toome}
 {key: G}
 {tempo: 100}
-# Source: https://tabs.ultimate-guitar.com/tab/koit-toome/mere-lapsed-chords-2425475
 
 {comment-vocals: Intro}
-{start_of_verse: label="I"}
-[Dsus4] [Cadd9] [Gadd2]
-{end_of_verse}
+{start_of_grid label="I" shape="2x4"}
+| Dsus4 . Cadd9 . | Gadd2 . . . ||
+{end_of_grid}
 
 {start_of_verse: label="S1"}
 Meil vanne [G]antud, [D/F#]leping [C/E]sõlmit[G]ud,
@@ -48,15 +47,12 @@ kus [Em]ainsana meil [C]hoida [D]teinete[G]ist.
 {end_of_bridge}
 
 {comment-vocals: Instrumentaal}
-{comment-guitar: 8×}
-{start_of_verse: label="IN"}
-[Cadd9] [G] [Cadd9] [G]
-[Cadd9] [G] [D] [C]
-[Cadd9/G] [G]
-[Cadd9/E] [G/D] [Cadd9] [G/B]
-[Am] [Bm]
-
-{end_of_verse}
+{start_of_grid label="IN" shape="2x4"}
+| Cadd9 . G . | Cadd9 . G . |
+| Cadd9 . G . | D . C . |
+| Cadd9/G . G . | Cadd9/E . G/D . |
+| Cadd9 . G/B . | Am . Bm . ||
+{end_of_grid}
 
 {chorus: label="R"}
 
